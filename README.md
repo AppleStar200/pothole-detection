@@ -10,13 +10,12 @@ Pothole Detection Dataset (YOLO format), 1 класс: `Pothole`.
 
 ## Модели
 В проекте сравниваются две разные архитектуры:
-- **Быстрая:** YOLOv8n (CNN, one-stage)
-- **Точная:** RT-DETR (Transformer, one-stage)
-
+- **Быстрая:** YOLOv8n
+- **Точная:** Faster R-CNN (ResNet-50-FPN)
 *Метрики будут добавлены после обучения.*
 
 ## Структура проекта
-- `notebooks/` — ноутбук с обучением моделей (Google Colab)
+- `notebooks/` — ноутбук с обучением моделей ()
 - `models/` — веса обученных моделей
 - `backend.py` — логика инференса / API
 - `app.py` — веб-интерфейс на Streamlit
